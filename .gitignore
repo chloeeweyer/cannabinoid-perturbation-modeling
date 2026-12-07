@@ -1,0 +1,47 @@
+# System files
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+
+# Model weights
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Large datasets
+*.rds
+*.RDS
+*.h5ad
+*.h5
+*.hdf5
+*.parquet
+data/raw/
+
+# Unreviewed results
+results/raw/
+*_raw.txt
+
+# Credentials
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Generated research artifacts
+data/
+results/
+provenance/
+*.csv
+*.zip
+*.tar.gz
+*.log
